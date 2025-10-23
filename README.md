@@ -64,6 +64,10 @@ Select which design pertains to what you are trying to build below:
 
 ### versal-sar-backprojection-design
 
+NOTE: This design uses Git LFS. You must install `git-lfs` before running the below commands (e.g. `sudo apt install git-lfs`). Refer to 
+[versal-sar-backprojection-design:git-lfs-installation](https://github.com/nasa-jpl/versal-sar-backprojection-design/?tab=readme-ov-file#git-lfs-installation) 
+for more info.
+
 ```bash
 mkdir sar-backproject-versal-workspace
 cd sar-backproject-versal-workspace
@@ -73,10 +77,6 @@ cd versal-sar-backprojection-design
 git lfs install
 git lfs pull
 ```
-
-NOTE: This design uses Git LFS. Refer to 
-[versal-sar-backprojection-design:git-lfs-installation](https://github.com/nasa-jpl/versal-sar-backprojection-design/?tab=readme-ov-file#git-lfs-installation) 
-for more info.
 
 For more information on how to **build** and **flash** the Versal SAR Backprojection design, follow the 
 [versal-sar-backprojection-design](https://github.com/nasa-jpl/versal-sar-backprojection-design) repo instructions.
