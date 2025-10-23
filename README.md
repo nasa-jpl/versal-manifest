@@ -55,24 +55,12 @@ As more efforts at JPL focus on utilizing Versal, more XML manifest files can be
 This will help unify Versal efforts around the lab, as well as facilitate software reuse from other 
 repos.
 
-NOTE: Some of the manifest files use SSH protocol for fetching repos so make sure you have your SSH 
-public key registered on your GitHub/GitLab account (whichever one this code is hosted on).
-
 The below commands gather dependencies required to build all software for their respective
 designs. This includes all source code for building the Linux OS and applications running 
 on the ARM Cortex-A72, as well as any software for the other compute elements in the Versal 
 (AI/DSP Engine, FPGA, etc.) required for running the design. 
 
 Select which design pertains to what you are trying to build below:
-
-### versal-lvs-img-cross-corr-design
-
-```bash
-mkdir lvs-versal-workspace
-cd lvs-versal-workspace
-repo init -u ssh://git@github.jpl.nasa.gov/atowens/versal-manifest.git -b scarthgap -m lvs-img-cross-corr-design.xml
-repo sync -j4
-```
 
 ### versal-sar-backprojection-design
 
@@ -87,8 +75,8 @@ git lfs pull
 ```
 
 NOTE: This design uses Git LFS. Refer to 
-[versal-sar-backprojection-design:git-lfs-installation](https://github.jpl.nasa.gov/atowens/versal-sar-backprojection-design/?tab=readme-ov-file#git-lfs-installation) 
+[versal-sar-backprojection-design:git-lfs-installation](https://github.com/nasa-jpl/versal-sar-backprojection-design/?tab=readme-ov-file#git-lfs-installation) 
 for more info.
 
 For more information on how to **build** and **flash** the Versal SAR Backprojection design, follow the 
-[versal-sar-backprojection-design](https://github.jpl.nasa.gov/atowens/versal-sar-backprojection-design) repo instructions.
+[versal-sar-backprojection-design](https://github.com/nasa-jpl/versal-sar-backprojection-design) repo instructions.
