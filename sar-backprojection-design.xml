@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="nasa-jpl" fetch="https://github.com/nasa-jpl"/>
+    <remote name="yocto" fetch="https://git.yoctoproject.org" revision="scarthgap"/>
+    <remote name="openembedded" fetch="https://git.openembedded.org" revision="scarthgap"/>
+    <remote name="xilinx" fetch="https://github.com/Xilinx" revision="scarthgap"/>
+    <remote name="kraj" fetch="https://github.com/kraj" revision="scarthgap"/>
+    <remote name="austinowens" fetch="https://github.com/AustinOwens" revision="scarthgap"/>
+
+    <default remote="nasa-jpl"/>
+
+    <!--JPL Yocto Repos-->
+    <project name="versal-yocto-build" revision="main" path="versal-yocto-build"/>
+    <project name="meta-jpl-versal" revision="scarthgap" path="versal-yocto-build/workspace/poky/meta-jpl-versal"/>
+
+    <!--JPL Design Repos-->
+    <project name="versal-sar-backprojection-design" revision="main" path="versal-sar-backprojection-design"/>
+
+    <!--3rd Party Repos-->
+    <project name="poky" remote="yocto" path="versal-yocto-build/workspace/poky"/>
+    <project name="meta-openembedded" remote="openembedded" path="versal-yocto-build/workspace/poky/meta-openembedded"/>
+    <project name="meta-arm" remote="yocto" path="versal-yocto-build/workspace/poky/meta-arm"/>
+    <project name="meta-xilinx" remote="xilinx" path="versal-yocto-build/workspace/poky/meta-xilinx"/>
+    <project name="meta-xilinx-tools" remote="xilinx" path="versal-yocto-build/workspace/poky/meta-xilinx-tools"/>
+    <project name="meta-clang" remote="kraj" path="versal-yocto-build/workspace/poky/meta-clang"/>
+    <project name="meta-openamp" remote="austinowens" path="versal-yocto-build/workspace/poky/meta-openamp"/>
+</manifest>
+
