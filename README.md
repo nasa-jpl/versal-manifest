@@ -67,7 +67,7 @@ Select which design pertains to what you are trying to build below:
 ```bash
 mkdir sar-backproject-versal-workspace
 cd sar-backproject-versal-workspace
-repo init -u ssh://git@github.jpl.nasa.gov/atowens/versal-manifest.git -b scarthgap -m sar-backprojection-design.xml
+repo init -u https://github.com/nasa-jpl/versal-manifest -b scarthgap -m sar-backprojection-design.xml
 repo sync -j4
 cd versal-sar-backprojection-design
 git lfs install
